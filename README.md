@@ -47,7 +47,3 @@ Themidie hooks the following functions:
 
 ### Limitations
 Themidie only works for x64 executables, tested on various Themida 3.x+ versions, Windows 10 2004, latest x64dbg and ScyllaHide versions.
-
-
-#### Contact
-Discord: VenTaz#8766
